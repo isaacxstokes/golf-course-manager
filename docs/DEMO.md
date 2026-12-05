@@ -28,3 +28,5 @@ Plan for about 5 minutes. Accounts: admin, staff, viewer (passwords are the ones
 
 ## Screenshots worth taking tonight (for backup)
 Lockout message, the refused fake PNG, the delete warning, `npm test` output, and the HTTPS padlock. If the live demo fails, show these.
+
+Rehearsed Dec 5: all six steps worked locally; 24/24 tests pass; CI green.
